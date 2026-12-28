@@ -1,27 +1,17 @@
 # Amiri
 
-Amiri is a classical naskh for books and other running text, by Khaled Hosny at Alif Type. It is a revival of the typeface of the Bulaq Press in Cairo, also known as the Amiria Press, from the early 20th century.
+Amiri is a classical naskh typeface for running text, by Khaled Hosny at Alif Type.
 
-Scripts: Arabic, Latin.
+Scripts: Arabic and Latin.
 
-| Folder | Styles | Version | In texish |
-|---|---|---|---|
-| `fonts/Amiri` | Regular, Italic, Bold, Bold Italic | 1.002 | `amiri` |
+Styles: Regular, italic, bold, and bold italic.
 
-## Where it is from
+Add it to a project:
 
-The project is at [aliftype/amiri](https://github.com/aliftype/amiri). They are the files that Google Fonts gives for download.
+    texish add amiri
 
-These are the unmodified files of their makers and publishers, collected for [texish](https://github.com/texish/texish).
+and name it in the document:
 
-## In texish
+    \typeface{amiri}
 
-    {\typeface{amiri} …}
-
-It comes with the other typefaces of texish: `brew install edadma/tap/texish-fonts`.
-
-## License
-
-Amiri is under the SIL Open Font License 1.1. The text is in `LICENSE`, and beside the fonts in each folder.
-
-> Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).
+The license is the SIL Open Font License 1.1. Its text is in `LICENSE` and beside the fonts.
